@@ -137,7 +137,7 @@
   "resolutions": {
     "typescript": "5.9.2",
     "bufferutil": "^4.0.8",
-    "ws": "^8.18.0",
+    "ws": "^8.23.1",
     "puppeteer": "^25.10.0",
     "whatwg-url": "13.0.0",
     "axios": "^1.20.0",
@@ -149,7 +149,8 @@
     "lodash": "4.18.1",
     "multer": "2.5.0",
     "protobufjs": "8.8.0",
-    "tar": "7.5.22",
+    "tar": "7.5.24",
+    "cross-spawn": "^7.1.2",
     "browserslist": "4.29.1",
     "form-data": "4.0.6",
     "glob": "14.0.6",
