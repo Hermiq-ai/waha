@@ -1,0 +1,33 @@
+# Trivy ignore list for the "fail on fixable CRITICAL/HIGH" gate in
+# .github/workflows/push-to-docr.yaml. The full, unfiltered findings still go
+# into the trivy-report artifact (ISO 27001 A.8.8 evidence).
+#
+# Every entry MUST carry an exp: date. When it passes, the CVE gates the build
+# again and the decision has to be revisited, not silently extended.
+#
+# ── node-tar < 8.0.0 (accepted 2026-12-04, review by 2027-01-04) ────────────
+# Fixed only in tar 8.x. tar 8 changed the extract stream API and breaks
+# @mapbox/node-pre-gyp (all versions, incl. 2.0.3 which requires tar ^7):
+# `yarn install` fails in grpc-tools with "dest.on is not a function".
+# tar is only used by install-time tooling (node-pre-gyp, node-gyp, cacache,
+# sqlite3's installer); WAHA's src/ never imports it, so the running service
+# does not extract untrusted archives with it. tar is pinned to 7.5.24, which
+# fixes CVE-2026-140242. Remove these once node-pre-gyp supports tar 8.
+CVE-2026-140230 exp:2027-01-04
+CVE-2026-140231 exp:2027-01-04
+CVE-2026-140234 exp:2027-01-04
+CVE-2026-140235 exp:2027-01-04
+CVE-2026-140236 exp:2027-01-04
+CVE-2026-140238 exp:2027-01-04
+CVE-2026-140239 exp:2027-01-04
+CVE-2026-140240 exp:2027-01-04
+CVE-2026-140241 exp:2027-01-04
+CVE-2026-140244 exp:2027-01-04
+CVE-2026-140245 exp:2027-01-04
+CVE-2026-140246 exp:2027-01-04
+CVE-2026-140247 exp:2027-01-04
+CVE-2026-140248 exp:2027-01-04
+CVE-2026-140249 exp:2027-01-04
+CVE-2026-140250 exp:2027-01-04
+CVE-2026-140251 exp:2027-01-04
+CVE-2026-140252 exp:2027-01-04

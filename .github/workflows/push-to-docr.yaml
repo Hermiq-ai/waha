@@ -75,6 +75,11 @@ jobs:
           severity: CRITICAL,HIGH
           ignore-unfixed: true
           scanners: vuln,secret
+          # Accepted risks, each with an expiry date and justification.
+          # Applies only to this gate, not to the evidence report above. Not named
+          # .trivyignore on purpose: Trivy reads that by default, which would
+          # silently filter the evidence report too.
+          trivyignores: .trivyignore.gate
           exit-code: "1"
           timeout: 10m
 
