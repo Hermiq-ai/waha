@@ -12976,7 +12976,7 @@ __metadata:
     undici: "npm:^8.12.2"
     uniqid: "npm:^5.4.0"
     user-agents: "npm:^1.1.669"
-    whatsapp-web.js: "github:Hermiq-ai/whatsapp-web.js#0cf1f706c6cca92798d3e5ceb8794de17a42847a"
+    whatsapp-web.js: "github:Hermiq-ai/whatsapp-web.js#41b2c49b08a6cbfd611dfd98d00ea48b634693cf"
     write-file-atomic: "npm:^6.0.0"
     yaml: "npm:^2.8.3"
     zod: "npm:^4.6.6"
@@ -13085,9 +13085,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"whatsapp-web.js@github:Hermiq-ai/whatsapp-web.js#0cf1f706c6cca92798d3e5ceb8794de17a42847a":
+"whatsapp-web.js@github:Hermiq-ai/whatsapp-web.js#41b2c49b08a6cbfd611dfd98d00ea48b634693cf":
   version: 1.34.7
-  resolution: "whatsapp-web.js@https://github.com/Hermiq-ai/whatsapp-web.js.git#commit=0cf1f706c6cca92798d3e5ceb8794de17a42847a"
+  resolution: "whatsapp-web.js@https://github.com/Hermiq-ai/whatsapp-web.js.git#commit=41b2c49b08a6cbfd611dfd98d00ea48b634693cf"
   dependencies:
     archiver: "npm:7.0.1"
     fluent-ffmpeg: "npm:2.1.3"
@@ -13104,7 +13104,7 @@ __metadata:
       optional: true
     unzipper:
       optional: true
-  checksum: 10/ea15e6a0f6d00a2d7e5208579520bd8f4df531a41609d35852d481eb582e41275bcdf6264506bd812e792a8b9df5b146d17cfe9ff1e35e9986a4bbf6f65e1482
+  checksum: 10/36e202dd54c6be63d70d4e6966b48f816cc77be4e10d77b25bd9c70bb38c02ba32ba03450b6e6ca6027729ef61760deb4cc8200b88c70015bc2e836528af34f8
   languageName: node
   linkType: hard
 
