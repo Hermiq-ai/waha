@@ -37,7 +37,16 @@ jobs:
         run: |
           set -euo pipefail
 
+          # --provenance=false: one image manifest per push. ubuntu-latest's
+          # Docker now attaches an unsigned provenance attestation by default,
+          # so each push became an OCI index (the tagged 7 kB entry) plus an
+          # UNTAGGED image and attestation in DOCR (first seen on 440be5e,
+          # 2026-12-04). Nothing consumes the attestation, and the real image
+          # being untagged puts it at risk from untagged-manifest garbage
+          # collection. Same fix as the backend workflow in the main repo.
+          # Drop this flag only together with signing/verifying.
           docker build \
+            --provenance=false \
             --tag "${IMAGE_NAME}:${GITHUB_SHA}" \
             --secret id=github_token,env=WWEBJS_READ_TOKEN \
             .
