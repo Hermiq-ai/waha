@@ -126,7 +126,7 @@
     "undici": "^8.12.2",
     "uniqid": "^5.4.0",
     "user-agents": "^1.1.669",
-    "whatsapp-web.js": "github:Hermiq-ai/whatsapp-web.js#41b2c49b08a6cbfd611dfd98d00ea48b634693cf",
+    "whatsapp-web.js": "github:Hermiq-ai/whatsapp-web.js#abef9e2910d6e0040c5cb8d4147ced2685eada06",
     "write-file-atomic": "^6.0.0",
     "yaml": "^2.8.3",
     "zod": "^4.6.6"
