@@ -126,7 +126,7 @@
     "undici": "^8.12.2",
     "uniqid": "^5.4.0",
     "user-agents": "^1.1.669",
-    "whatsapp-web.js": "github:Hermiq-ai/whatsapp-web.js#abef9e2910d6e0040c5cb8d4147ced2685eada06",
+    "whatsapp-web.js": "github:Hermiq-ai/whatsapp-web.js#a42c816dd3a729b8210179e5683b41a62c3c2ae4",
     "write-file-atomic": "^6.0.0",
     "yaml": "^2.8.3",
     "zod": "^4.6.6"
@@ -150,7 +150,6 @@
     "multer": "2.5.0",
     "protobufjs": "8.8.0",
     "tar": "7.5.24",
-    "unzipper": "0.12.5",
     "cross-spawn": "^7.1.2",
     "browserslist": "4.29.1",
     "form-data": "4.0.6",
